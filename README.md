@@ -1,20 +1,40 @@
-## 📊 Statistiques GitHub
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Daneisra — Informatique, développement et création" src="assets/banner-light.svg" width="100%">
+</picture>
 
-![Statistiques](https://github-readme-stats.vercel.app/api?username=Daneisra&show_icons=true&theme=github_dark&hide_border=true)
+Technicien informatique indépendant, je développe des outils, automatise des tâches et crée des applications autour de mes projets professionnels et personnels.
 
-## 💻 Langages
+[**DannyTech**](https://dannytech.fr/) · [**Monde d’Hesta**](https://hesta.dannytech.fr/)
 
-![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=Daneisra&layout=compact&theme=github_dark&hide_border=true)
+## Projets
 
-<h2>🐍 Contributions</h2>
+| Projet | Description |
+| :--- | :--- |
+| [Hesta Hub](https://github.com/Daneisra/Hesta-Hub) | Portail central de l’écosystème du Monde d’Hesta. |
+| [Carte Hesta](https://github.com/Daneisra/Carte-Hesta) | Cartographie interactive, chronologie et planning de jeu de rôle. |
+| [Hesta Codex](https://github.com/Daneisra/Hesta-Codex) | Base de connaissances structurée de l’univers. |
+| [Armures d100 Hesta](https://github.com/Daneisra/Armures-d100-Hesta) | Calculateur et gestionnaire d’armures pour le jeu de rôle. |
+| [Kingshot Vikings Planner](https://github.com/Daneisra/Kingshot-Vikings-Planner) | Outil de planification communautaire. |
+
+## Technologies & domaines
+
+**Développement** · TypeScript, JavaScript, Node.js, Python, HTML/CSS  
+**Infrastructure** · Linux, Debian, Windows, PostgreSQL, Docker  
+**Outils & méthodes** · Git, GitHub Actions, automatisation, maintenance informatique
+
+## Statistiques GitHub
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="assets/snake-dark.svg"
-  />
-  <img
-    alt="Snake animation"
-    src="assets/snake.svg"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="Statistiques des dépôts publics et répartition des langages" src="assets/stats-light.svg" width="100%">
 </picture>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img alt="Animation Snake du calendrier de contributions GitHub" src="assets/snake.svg" width="100%">
+</picture>
+
+<sub>Statistiques des dépôts publics et animation actualisées automatiquement avec GitHub Actions.</sub>
